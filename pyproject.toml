@@ -1,0 +1,29 @@
+[project]
+name = "numpy-pandas-pytorch-lab"
+version = "0.1.0"
+description = "A hands-on ML engineering practice lab for NumPy, Pandas, Matplotlib, Scikit-Learn, and PyTorch."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "scikit-learn",
+  "torch",
+  "pytest",
+  "joblib",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = [
+  "tests",
+  "lessons",
+  "mini_projects",
+  "capstone/tests",
+]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

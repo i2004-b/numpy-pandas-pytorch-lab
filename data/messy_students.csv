@@ -1,0 +1,9 @@
+student_id,name,grade,score,signup_date,city
+1,Ada,A,95,2024-01-05,NY
+2, Ben ,B,82,2024/01/07,SF
+3,Chen,,77,,LA
+3,Chen,,77,,LA
+4,Dia,C,,2024-02-10,NY
+5,Eli,B,88,not_a_date,SF
+6,Fay,A,91,2024-03-01,
+
